@@ -1,0 +1,13 @@
+{
+  "name": "moltnft",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@10.27.0",
+  "scripts": {
+    "build": "pnpm --filter @moltnft/web build && pnpm --filter @moltnft/api build",
+    "dev": "pnpm --filter @moltnft/api dev",
+    "lint": "pnpm -r lint",
+    "typecheck": "pnpm -r typecheck",
+    "build:program": "pnpm --filter @moltnft/marketplace-program build"
+  }
+}
