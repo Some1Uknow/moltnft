@@ -28,5 +28,5 @@ coverage/
 
 # Nested package manager locks
 programs/marketplace/pnpm-lock.yaml
-
+docs/
 .env.local
